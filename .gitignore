@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+output/
+site/
+journal/
+.env
